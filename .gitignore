@@ -1,0 +1,10 @@
+*.pt
+*.safetensors
+*.gguf
+*.npz
+*.tar.gz
+*.zip
+.DS_Store
+__pycache__/
+.env
+native_training_checkpoint/
