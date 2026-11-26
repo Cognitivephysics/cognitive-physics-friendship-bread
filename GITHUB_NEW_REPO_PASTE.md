@@ -17,16 +17,38 @@ Or: https://github.com/new → Owner: **Cognitivephysics**
 | **Add .gitignore** | Python (optional; staging includes `.gitignore`) |
 | **Add license** | MIT License (recommended) |
 
-After **Create repository**, run from your machine:
+### Step A — Create the empty repo on GitHub (required first)
+
+`Repository not found` means **Step A was skipped**. Git cannot push until the repo exists.
+
+1. Sign in at https://github.com  
+2. Open **https://github.com/organizations/Cognitivephysics/repositories/new**  
+3. Name: **`cognitive-physics-friendship-bread`** (exact, lowercase, hyphens)  
+4. **Public** · **Do not** add README / license / gitignore on GitHub (you already committed those)  
+5. Click **Create repository**
+
+### Step B — Push your existing commit
+
+You already have commit `b423c0c` locally. Only push:
 
 ```bash
 cd ~/Developer/CognitivePhysics-slm-v1/joel-lm/exports/cognitive-physics-friendship-bread-github-staging
-git init -b main
-git add README.md LICENSE .gitignore RELEASE_ASSETS.md
-git commit -m "Cognitive Physics Friendship Bread — starter batch README"
+
+# if you already ran `git remote add` once and it failed, fix URL:
+git remote remove origin 2>/dev/null
 git remote add origin https://github.com/Cognitivephysics/cognitive-physics-friendship-bread.git
+
 git push -u origin main
 ```
+
+**HTTPS auth:** use a [Personal Access Token](https://github.com/settings/tokens) as the password, or:
+
+```bash
+gh auth login
+gh repo create Cognitivephysics/cognitive-physics-friendship-bread --public --source=. --remote=origin --push
+```
+
+(Only use `gh repo create` if the repo does **not** already exist on GitHub.)
 
 Attach **Release** `thanksgiving-2026-100m` assets (do not commit to git):
 
