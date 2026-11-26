@@ -19,11 +19,11 @@ Inspired by [friendship bread](https://www.npr.org/sections/thesalt/2017/12/31/5
 
 The first **Breadcrumb** lineup:
 
-| Model | Params (approx.) | Role | Release |
-|--------|------------------|------|---------|
-| **Breadcrumb 3M** | ~3M | First starter | With 100M release pack (when trained) |
-| **Breadcrumb 30M** | ~30M | Expanded starter | In progress |
-| **Breadcrumb 100M** | **~98.7M** | Canon-scale starter | **[Thanksgiving 100M](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-100m)** |
+| Model | Params (approx.) | Role | Thanksgiving 2026 release |
+|--------|------------------|------|-------------------------|
+| **Breadcrumb 3M** | ~3M | First starter | [**thanksgiving-2026-3m**](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-3m) |
+| **Breadcrumb 30M** | ~30M | Expanded starter | [**thanksgiving-2026-30m**](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-30m) |
+| **Breadcrumb 100M** | **~98.7M** | Canon-scale starter | [**thanksgiving-2026-100m**](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-100m) |
 
 Architecture: **`CognitivePhysicsLM`** (custom decoder, not a fine-tune of a public foundation model).  
 Dialogue format: `User:` / `BREAD:`

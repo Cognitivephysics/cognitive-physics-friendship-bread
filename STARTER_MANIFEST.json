@@ -6,12 +6,49 @@
   "thanksgiving": "2026-11-26",
   "architecture": "CognitivePhysicsLM",
   "corpus_manifest_ref": "CP_CORPUS_V2_CLEAN version 20261126",
+  "releases": {
+    "thanksgiving-2026-3m": "Breadcrumb 3M — v2-clean SFT",
+    "thanksgiving-2026-30m": "Breadcrumb 30M — v2-clean SFT",
+    "thanksgiving-2026-100m": "Breadcrumb 100M — v2-clean SFT"
+  },
   "breadcrumbs": {
+    "3m": {
+      "slug": "Breadcrumb-3M",
+      "P_label": "P-3.0M",
+      "params": 2970752,
+      "release_tag": "thanksgiving-2026-3m",
+      "sha256_release_files": {
+        "model.safetensors": "ed7453f8f69f79af73a4db985de7d4e08c925cd1d049cadbd0ba5aef98533adc",
+        "model-F16.gguf": "e2d1e89be8e067c928b5d7e5643c8b03027c33aa724d862c9869ec029ba815ef",
+        "model-Q8_0.gguf": "5ae1f4fcf1ca412d79ab77e9aa9d5ebe5d1c352f94346b69b9fd7b203a37812d",
+        "model-Q4_K_M.gguf": "1da3138256bddc9a8bd15007a97fb5649e9f88e1006a99cac829a2f8f9852b84",
+        "config.json": "d782aa0ae9a72106c6822251519aaadf97cd2542e13e27d73c0fed4355c90500",
+        "tokenizer.json": "f14f34b288a012a588c49bfe60db2910403869c20982b37b585b74704685360b"
+      },
+      "source_checkpoint": "models-FRIENDSHIP-BREAD/BREAD_FULL",
+      "exported_at": "2026-11-26T22:16:34.984908+00:00"
+    },
+    "30m": {
+      "slug": "Breadcrumb-30M",
+      "P_label": "P-30M",
+      "params": 29578240,
+      "release_tag": "thanksgiving-2026-30m",
+      "sha256_release_files": {
+        "model.safetensors": "ffad204a8cf3170e040e36796561ff2d7720a199a31b3ce8a0ca389e1395fdbb",
+        "model-F16.gguf": "1e054d35a23a01bc1d1dd310dbfb5302ebcc89b6544933356feb216e37a97b72",
+        "model-Q8_0.gguf": "98875ec93a3d62109e6abfd92bd2722d05c4a0dd2b5e1ac9a5656cc6c10ad2db",
+        "model-Q4_K_M.gguf": "6552733a75b8cd4ad57c9500d760d0c046581a6d06d2c97047b5550e377ef88d",
+        "config.json": "a53400f78d377835826a223fe98525fd7f07e1418d453985e1ce862bde802a9f",
+        "tokenizer.json": "f14f34b288a012a588c49bfe60db2910403869c20982b37b585b74704685360b"
+      },
+      "source_checkpoint": "models-FRIENDSHIP-BREAD-P30M/BREAD_FULL",
+      "exported_at": "2026-11-26T22:16:39.819867+00:00"
+    },
     "100m": {
       "slug": "Breadcrumb-100M",
       "P_label": "P-100M",
       "params": 98681088,
-      "release_tag_planned": "thanksgiving-2026-100m",
+      "release_tag": "thanksgiving-2026-100m",
       "sha256_release_files": {
         "model.safetensors": "5ef4b6d084697071d33d51508567063a1976cc3b0a383742960f328b6efe7ab7",
         "model-F16.gguf": "5a19c9dd5d49c8f3bab647c4054e11ef131b2c9adf514119e8547f3165785a99",
@@ -22,20 +59,8 @@
       },
       "source_checkpoint": "models-FRIENDSHIP-BREAD-P100M/BREAD_FULL",
       "exported_at": "2026-11-26T18:57:28.712624+00:00"
-    },
-    "3m": {
-      "slug": "Breadcrumb-3M",
-      "P_label": "P-3.0M",
-      "params": 2970752,
-      "status": "export_available_locally",
-      "release_status": "pending_training_refresh"
-    },
-    "30m": {
-      "slug": "Breadcrumb-30M",
-      "P_label": "P-30M",
-      "status": "training_in_progress"
     }
   },
   "gguf_note": "Portable archives only; not stock llama.cpp or Ollama without custom arch",
-  "verified_by_maintainer": "Weights not independently re-evaluated at publish time — hashes provided for reproducibility"
+  "verified_by_maintainer": "Hashes for files on tagged Thanksgiving 2026 releases; verify after download."
 }

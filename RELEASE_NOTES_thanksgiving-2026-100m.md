@@ -1,15 +1,17 @@
-Happy Thanksgiving.
+# Thanksgiving 2026 — Breadcrumb **100M**
 
-First public **starter batch** of **Cognitive Physics Friendship Bread — Breadcrumb 100M** (~98.7M parameters, **CognitivePhysicsLM** architecture).
+Happy Thanksgiving. Public **100M** starter batch (**~98.7M** parameters, **CognitivePhysicsLM**).
+
+**Tag:** `thanksgiving-2026-100m` · canon-scale v2 SFT
 
 | Asset | Use |
 |-------|-----|
-| `model.safetensors` | Continue training / PyTorch inference (see [THE_RECIPE](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/docs/THE_RECIPE.md)) |
-| `native_training_checkpoint/` (in full tarball) | `model.pt` + vocab + SEAL for monorepo resume |
-| `model-F16.gguf`, `model-Q8_0.gguf`, `model-Q4_K_M.gguf` | **Portable weight archives** — not stock Ollama or llama.cpp ([BREAD_GGUF](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/docs/BREAD_GGUF.md)) |
+| `model.safetensors` | Continue training / chat — [QUICKSTART](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/docs/QUICKSTART.md) |
+| `FRIENDSHIP-BREAD-100M-PUBLIC-*.tar.gz` (if attached) | `native_training_checkpoint/` for PyTorch resume |
+| GGUF | Portable archives only — not stock Ollama/llama.cpp ([BREAD_GGUF](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/docs/BREAD_GGUF.md)) |
 
-**Verify downloads:** SHA256 in [`STARTER_MANIFEST.json`](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/STARTER_MANIFEST.json) on `main`.
+SHA256 for this release in [`STARTER_MANIFEST.json`](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/STARTER_MANIFEST.json).
 
 **Literature → Data → Learning → Weights → Shared discovery.**
 
-The starter is ours. What grows from it is yours.
+**Sibling releases:** [3M](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-3m) · [30M](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-30m) · [100M](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-100m)
