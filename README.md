@@ -1,47 +1,70 @@
 # Cognitive Physics Friendship Bread
 
-**A starter batch of intelligence.** Made from scratch. Meant to be shared.
+**A starter batch of intelligence.**  
+Made from scratch. Shared in gratitude. Built to grow.
 
-*Thanksgiving 2026 — Breadcrumb lineup (3M · 30M · 100M)*
+**Thanksgiving — November 26, 2026**
 
-Made from scratch. Given in gratitude. Grown through discovery.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
 
-## What this is
+## Happy Thanksgiving
 
-**Cognitive Physics Friendship Bread** is a family of small language models trained from scratch on curated Cognitive Physics dialogue (`User:` / `BREAD:`). They are **starter batches**—weights and recipes for study, fine-tuning, and independent research—not claims about consciousness or a finished theory of mind and matter.
+After more than a year of independent authorship, scientific exploration, and computational experimentation, we introduce **Cognitive Physics Friendship Bread**—small language models trained **from scratch** on a curated corpus derived from the Cognitive Physics body of work.
 
-| Model | Role | Release status |
-|--------|------|----------------|
-| **Friendship Bread 3M** | First starter | Weights in [Releases](../../releases) |
-| **Friendship Bread 30M** | Expanded starter | Coming when training completes |
-| **Friendship Bread 100M** | Canon-scale starter | **[Releases](../../releases)** — default chat weights |
+Inspired by [friendship bread](https://www.npr.org/sections/thesalt/2017/12/31/562868016/the-friendship-bread-project-can-baking-promote-unity-in-a-divided-world), these weights are **starter batches**, not finished products.
 
-## Download (100M)
+**Literature → Data → Learning → Weights → Shared discovery.**
 
-See **[Releases](../../releases)** for:
+The first **Breadcrumb** lineup:
 
-- `model.safetensors` — continue training
-- `model-F16.gguf` / `model-Q8_0.gguf` / `model-Q4_K_M.gguf` — portable archives
-- `config.json`, `tokenizer.json`
-- `native_training_checkpoint/` — PyTorch resume bundle
+| Model | Params (approx.) | Role | Release |
+|--------|------------------|------|---------|
+| **Breadcrumb 3M** | ~3M | First starter | With 100M release pack (when trained) |
+| **Breadcrumb 30M** | ~30M | Expanded starter | In progress |
+| **Breadcrumb 100M** | **~98.7M** | Canon-scale starter | **[Releases](../../releases)** |
 
-**Recommended:** `model-Q8_0.gguf` for balance of size and precision; `model.safetensors` if you plan to fine-tune.
+Architecture: **`CognitivePhysicsLM`** (custom decoder, not a fine-tune of a public foundation model).  
+Dialogue format: `User:` / `BREAD:`
 
-### llama.cpp note
+> *This is not the conclusion of a theory. It is the beginning of an experiment that others are invited to continue.*  
+> *The starter is ours. What grows from it is yours.*
 
-These checkpoints use the custom **CognitivePhysicsLM** architecture. Stock `llama.cpp` does not load them yet. For inference today, use the **safetensors** or **native checkpoint** with the [CognitivePhysics-slm-v1](https://github.com/) training/eval code (`./joel bread`), or wait for a `cognitive_physics_lm` llama.cpp port.
+---
 
-## Train / chat locally (full stack)
+## Download
 
-Organization: **[Cognitivephysics](https://github.com/Cognitivephysics)** on GitHub.
+**[Releases](../../releases)** — attach when published:
 
-Clone the development repo that built these weights, copy release assets into `joel-lm/models-FRIENDSHIP-BREAD-P100M/BREAD_FULL/`, then:
+- `model.safetensors` — **continue training** (starter)
+- `model-F16.gguf` / `model-Q8_0.gguf` / `model-Q4_K_M.gguf` — **portable weight archives**
+- `config.json`, `tokenizer.json`, `native_training_checkpoint/`
 
-```bash
-./joel bread
-```
+**Recommended download:** `model-Q8_0.gguf` for size/precision balance, or `model.safetensors` to fine-tune.
+
+### GGUF and Ollama
+
+GGUF files here are **spec-compliant portable archives** of learned weights. They are **not** immediately runnable in stock **llama.cpp** or **Ollama** because `CognitivePhysicsLM` is a **custom architecture**. See [docs/BREAD_GGUF.md](docs/BREAD_GGUF.md).
+
+For chat today: use **safetensors** or **native PyTorch checkpoint** with the inference recipe in [docs/THE_RECIPE.md](docs/THE_RECIPE.md).
+
+---
+
+## Documentation
+
+| Doc | Purpose |
+|-----|---------|
+| [docs/MODEL_CARD.md](docs/MODEL_CARD.md) | Architecture, params, limits |
+| [docs/TRAINING_REPORT.md](docs/TRAINING_REPORT.md) | Corpus, steps, metrics (honest) |
+| [docs/BREADCRUMB_LINEAGE.md](docs/BREADCRUMB_LINEAGE.md) | 3M / 30M / 100M tree |
+| [docs/THE_RECIPE.md](docs/THE_RECIPE.md) | Train + infer reproduction |
+| [STARTER_MANIFEST.json](STARTER_MANIFEST.json) | Hashes, versions, license |
+| [RELEASE_ASSETS.md](RELEASE_ASSETS.md) | Release checklist |
+
+Related org repos: [The-Laws-of-Cognitive-Physics-Books](https://github.com/Cognitivephysics/The-Laws-of-Cognitive-Physics-Books) (literature). Full training monorepo is maintained locally for now; this repo is the **public weight + recipe** surface.
+
+---
 
 ## Scientific stance
 
@@ -49,14 +72,12 @@ Clone the development repo that built these weights, copy release assets into `j
 - No unverified capability claims.
 - Share the **means** of discovery, not only its products.
 
-## Friendship bread tradition
-
-Friendship bread is shared as a **starter culture**—nurtured over time, then divided so others can bake and pass it on. NPR’s [*The Salt* (2017)](https://www.npr.org/sections/thesalt/2017/12/31/562868016/the-friendship-bread-project-can-baking-promote-unity-in-a-divided-world) described it as a chain of generosity through food. We borrow that spirit for weights: **GGUF is easy to consume; safetensors is the starter to grow your own.**
+Long-term aim: study how intelligence **learns, adapts, and persists**—connections between mind and matter through mathematics, physics, and computation.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — [LICENSE](LICENSE).
 
 ---
 
-*Cognitive Physics Friendship Bread — November 26, 2026*
+*Cognitive Physics Friendship Bread · [Cognitivephysics](https://github.com/Cognitivephysics)*

@@ -25,4 +25,6 @@ Optional second asset: full tarball
 
 Release notes (paste):
 
-> Happy Thanksgiving. First public **starter batch** of Cognitive Physics Friendship Bread 100M (~99M params). Safetensors for fine-tuning; GGUF F16/Q8/Q4 for portable storage. Custom architecture — use PyTorch/safetensors with CognitivePhysics-slm-v1 for chat until llama.cpp support lands.
+> Happy Thanksgiving. First public **starter batch** of Cognitive Physics Friendship Bread 100M (~98.7M params, CognitivePhysicsLM). **Safetensors** = continue training. **GGUF** = portable weight archives (not stock Ollama/llama.cpp). See `docs/BREAD_GGUF.md` and `docs/THE_RECIPE.md`. SHA256 in `STARTER_MANIFEST.json`.
+
+**Do not** claim GGUF runs in Ollama without the custom arch port.

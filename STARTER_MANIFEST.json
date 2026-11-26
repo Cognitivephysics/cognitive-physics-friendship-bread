@@ -1,0 +1,41 @@
+{
+  "product": "Cognitive Physics Friendship Bread",
+  "organization": "https://github.com/Cognitivephysics",
+  "repository": "https://github.com/Cognitivephysics/cognitive-physics-friendship-bread",
+  "license": "MIT",
+  "thanksgiving": "2026-11-26",
+  "architecture": "CognitivePhysicsLM",
+  "corpus_manifest_ref": "CP_CORPUS_V2_CLEAN version 20261126",
+  "breadcrumbs": {
+    "100m": {
+      "slug": "Breadcrumb-100M",
+      "P_label": "P-100M",
+      "params": 98681088,
+      "release_tag_planned": "thanksgiving-2026-100m",
+      "sha256_release_files": {
+        "model.safetensors": "5ef4b6d084697071d33d51508567063a1976cc3b0a383742960f328b6efe7ab7",
+        "model-F16.gguf": "5a19c9dd5d49c8f3bab647c4054e11ef131b2c9adf514119e8547f3165785a99",
+        "model-Q8_0.gguf": "41a87b32209627dad502d6a492e1298d29856c464fd4cb95125fbdd3de10bed7",
+        "model-Q4_K_M.gguf": "f17e7b348afd29df3d9e315e669bdf87d22aea668d2b8c3acb5f545dc340eead",
+        "config.json": "316c7876706f00265f3262406cde179c65a2397b330866cf0a0472b53ab2e127",
+        "tokenizer.json": "f14f34b288a012a588c49bfe60db2910403869c20982b37b585b74704685360b"
+      },
+      "source_checkpoint": "models-FRIENDSHIP-BREAD-P100M/BREAD_FULL",
+      "exported_at": "2026-11-26T18:57:28.712624+00:00"
+    },
+    "3m": {
+      "slug": "Breadcrumb-3M",
+      "P_label": "P-3.0M",
+      "params": 2970752,
+      "status": "export_available_locally",
+      "release_status": "pending_training_refresh"
+    },
+    "30m": {
+      "slug": "Breadcrumb-30M",
+      "P_label": "P-30M",
+      "status": "training_in_progress"
+    }
+  },
+  "gguf_note": "Portable archives only; not stock llama.cpp or Ollama without custom arch",
+  "verified_by_maintainer": "Weights not independently re-evaluated at publish time — hashes provided for reproducibility"
+}
