@@ -7,7 +7,9 @@
 
 ## Inference (PyTorch — supported today)
 
-The reference implementation lives in the **Cognitive Physics SLM** monorepo (local development). Minimal steps after you have the training repo:
+**Public quick path (no monorepo):** [QUICKSTART.md](QUICKSTART.md) — `quickstart/bread_chat.py` + Release `model.safetensors`.
+
+The full reference implementation lives in the **Cognitive Physics SLM** monorepo (local development). Minimal steps after you have the training repo:
 
 ```bash
 # Copy release native checkpoint

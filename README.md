@@ -23,7 +23,7 @@ The first **Breadcrumb** lineup:
 |--------|------------------|------|---------|
 | **Breadcrumb 3M** | ~3M | First starter | With 100M release pack (when trained) |
 | **Breadcrumb 30M** | ~30M | Expanded starter | In progress |
-| **Breadcrumb 100M** | **~98.7M** | Canon-scale starter | **[Releases](../../releases)** |
+| **Breadcrumb 100M** | **~98.7M** | Canon-scale starter | **[Thanksgiving 100M](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-100m)** |
 
 Architecture: **`CognitivePhysicsLM`** (custom decoder, not a fine-tune of a public foundation model).  
 Dialogue format: `User:` / `BREAD:`
@@ -47,7 +47,17 @@ Dialogue format: `User:` / `BREAD:`
 
 GGUF files here are **spec-compliant portable archives** of learned weights. They are **not** immediately runnable in stock **llama.cpp** or **Ollama** because `CognitivePhysicsLM` is a **custom architecture**. See [docs/BREAD_GGUF.md](docs/BREAD_GGUF.md).
 
-For chat today: use **safetensors** or **native PyTorch checkpoint** with the inference recipe in [docs/THE_RECIPE.md](docs/THE_RECIPE.md).
+For chat today: use **safetensors** with **[Quick start](docs/QUICKSTART.md)** (`quickstart/bread_chat.py`), or the native PyTorch checkpoint in [docs/THE_RECIPE.md](docs/THE_RECIPE.md).
+
+### Try it in three commands
+
+```bash
+git clone https://github.com/Cognitivephysics/cognitive-physics-friendship-bread.git && cd cognitive-physics-friendship-bread
+gh release download thanksgiving-2026-100m -D weights -p model.safetensors -p config.json -p tokenizer.json
+pip install -r quickstart/requirements.txt && python quickstart/bread_chat.py --weights-dir weights
+```
+
+(See [docs/QUICKSTART.md](docs/QUICKSTART.md) if you don’t use `gh`.)
 
 ---
 
@@ -55,6 +65,7 @@ For chat today: use **safetensors** or **native PyTorch checkpoint** with the in
 
 | Doc | Purpose |
 |-----|---------|
+| **[docs/QUICKSTART.md](docs/QUICKSTART.md)** | **Download + chat in minutes** |
 | [docs/MODEL_CARD.md](docs/MODEL_CARD.md) | Architecture, params, limits |
 | [docs/TRAINING_REPORT.md](docs/TRAINING_REPORT.md) | Corpus, steps, metrics (honest) |
 | [docs/BREADCRUMB_LINEAGE.md](docs/BREADCRUMB_LINEAGE.md) | 3M / 30M / 100M tree |
