@@ -1,6 +1,8 @@
-# Quick start — download and chat (100M)
+# Quick start — download and chat
 
-Weights are **not** in git. Use **Releases** + this folder’s Python tools.
+![Pick a release and run locally](assets/thanksgiving-chase.png)
+
+Weights are **not** in git. Use **Releases** + this folder’s Python tools (tags: `thanksgiving-2026-3m`, `thanksgiving-2026-30m`, `thanksgiving-2026-100m`).
 
 ## 1. Clone (docs + quickstart code)
 
@@ -11,7 +13,13 @@ cd cognitive-physics-friendship-bread
 
 ## 2. Download release weights
 
-**Release:** [thanksgiving-2026-100m](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-100m)
+**Pick one release:**
+
+| Size | Tag |
+|------|-----|
+| 3M | [thanksgiving-2026-3m](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-3m) |
+| 30M | [thanksgiving-2026-30m](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-30m) |
+| 100M | [thanksgiving-2026-100m](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-100m) |
 
 **Browser:** open the release → download `model.safetensors`, `config.json`, `tokenizer.json` into `weights/`.
 

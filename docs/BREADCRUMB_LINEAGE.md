@@ -1,5 +1,7 @@
 # Breadcrumb lineage
 
+![Breadcrumb 3M · 30M · 100M — Thanksgiving releases](assets/thanksgiving-social-card.png)
+
 Independent **from-scratch** ladders share dialogue format and corpus hygiene; each size has its own M0/M1/SFT run tree.
 
 ```
@@ -12,7 +14,7 @@ Literature (Cognitive Physics canon)
 ┌───────────────────────────────────────────────────────┐
 │ Breadcrumb-3M (P-3.0M)                                  │
 │  M1: joel-lm/models/M1_BOOK                           │
-│  Deploy: models-FRIENDSHIP-BREAD/M_SFT → BREAD_FULL *  │
+│  Deploy: models-FRIENDSHIP-BREAD/BREAD_FULL ✓ (v2)   │
 ├───────────────────────────────────────────────────────┤
 │ Breadcrumb-30M (P-30M)                                │
 │  M1: joel-lm/models-P30M/M1_BOOK                      │

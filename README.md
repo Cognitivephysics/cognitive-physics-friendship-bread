@@ -1,5 +1,7 @@
 # Cognitive Physics Friendship Bread
 
+![From-scratch SLM — Thanksgiving 2026](docs/assets/hero-from-scratch-banner.png)
+
 **A starter batch of intelligence.**  
 Made from scratch. Shared in gratitude. Built to grow.
 

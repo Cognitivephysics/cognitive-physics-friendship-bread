@@ -1,5 +1,7 @@
 # Training report (Friendship Bread — honest snapshot)
 
+![Train → improve → share the next batch](assets/friendship-bread-ai-lab.png)
+
 **Report date:** 2026-11-26  
 **Scope:** Breadcrumb lineup training on local Cognitive Physics SLM stack  
 
