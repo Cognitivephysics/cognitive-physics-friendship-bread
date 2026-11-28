@@ -37,11 +37,12 @@ Dialogue format: `User:` / `BREAD:`
 
 ## Download
 
-**[Releases](../../releases)** — attach when published:
+**[Releases](../../releases)** — each tag includes:
 
 - `model.safetensors` — **continue training** (starter)
 - `model-F16.gguf` / `model-Q8_0.gguf` / `model-Q4_K_M.gguf` — **portable weight archives**
-- `config.json`, `tokenizer.json`, `native_training_checkpoint/`
+- `config.json`, `tokenizer.json`
+- **`FRIENDSHIP-BREAD-*-NATIVE-20261126.tar.gz`** — full starter (`native_training_checkpoint/model.pt`, safetensors, config, tokenizer)
 
 **Recommended download:** `model-Q8_0.gguf` for size/precision balance, or `model.safetensors` to fine-tune.
 

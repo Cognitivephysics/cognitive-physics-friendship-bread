@@ -7,7 +7,7 @@ Happy Thanksgiving. Public **100M** starter batch (**~98.7M** parameters, **Cogn
 | Asset | Use |
 |-------|-----|
 | `model.safetensors` | Continue training / chat — [QUICKSTART](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/docs/QUICKSTART.md) |
-| `FRIENDSHIP-BREAD-100M-PUBLIC-*.tar.gz` (if attached) | `native_training_checkpoint/` for PyTorch resume |
+| `FRIENDSHIP-BREAD-100M-PUBLIC-20261126.tar.gz` | Full starter: `native_training_checkpoint/`, all GGUF + safetensors |
 | GGUF | Portable archives only — not stock Ollama/llama.cpp ([BREAD_GGUF](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/docs/BREAD_GGUF.md)) |
 
 SHA256 for this release in [`STARTER_MANIFEST.json`](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/STARTER_MANIFEST.json).

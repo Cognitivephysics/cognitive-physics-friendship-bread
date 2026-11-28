@@ -7,6 +7,7 @@ Happy Thanksgiving. First public **3M** starter batch (**~3.0M** parameters, **C
 | Asset | Use |
 |-------|-----|
 | `model.safetensors` | Train / chat — [QUICKSTART](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/docs/QUICKSTART.md) |
+| `FRIENDSHIP-BREAD-3M-NATIVE-20261126.tar.gz` | One download: `native_training_checkpoint/`, safetensors, config, tokenizer |
 | GGUF | Portable archives only — not stock Ollama/llama.cpp |
 
 SHA256 for this release in [`STARTER_MANIFEST.json`](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/blob/main/STARTER_MANIFEST.json).
