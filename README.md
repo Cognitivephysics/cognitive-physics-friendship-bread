@@ -74,9 +74,11 @@ pip install -r quickstart/requirements.txt && python quickstart/bread_chat.py --
 | [docs/BREADCRUMB_LINEAGE.md](docs/BREADCRUMB_LINEAGE.md) | 3M / 30M / 100M tree |
 | [docs/THE_RECIPE.md](docs/THE_RECIPE.md) | Train + infer reproduction |
 | [STARTER_MANIFEST.json](STARTER_MANIFEST.json) | Hashes, versions, license |
-| [RELEASE_ASSETS.md](RELEASE_ASSETS.md) | Release checklist |
+| [RELEASE_ASSETS.md](RELEASE_ASSETS.md) | What each Release contains |
 
-Related org repos: [The-Laws-of-Cognitive-Physics-Books](https://github.com/Cognitivephysics/The-Laws-of-Cognitive-Physics-Books) (literature). Full training monorepo is maintained locally for now; this repo is the **public weight + recipe** surface.
+Related org repo: [The-Laws-of-Cognitive-Physics-Books](https://github.com/Cognitivephysics/The-Laws-of-Cognitive-Physics-Books) (literature).
+
+**For visitors:** everything runs on **your** computer after you download from [Releases](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases). This repository does not open a connection to the publisher’s machine.
 
 ---
 

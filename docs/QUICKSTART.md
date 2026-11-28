@@ -70,8 +70,4 @@ Tips:
 
 ## Continue training
 
-Use `model.safetensors` + your JSONL (`User:` / `BREAD:` lines). Full trainer lives in the maintainer monorepo; tarball includes `native_training_checkpoint/model.pt` for PyTorch resume — see [THE_RECIPE.md](THE_RECIPE.md).
-
-## Full reference implementation
-
-Maintainers may use **CognitivePhysics-slm-v1** with `./joel bread` and `eval/chat.py`; behavior should match this quickstart for the same weights.
+Use `model.safetensors` + your JSONL (`User:` / `BREAD:` lines). Tarballs include `native_training_checkpoint/model.pt` — see [THE_RECIPE.md](THE_RECIPE.md).

@@ -103,7 +103,7 @@ def main() -> None:
     wd = args.weights_dir.expanduser().resolve()
     for name in ("model.safetensors", "config.json"):
         if not (wd / name).is_file():
-            raise SystemExit(f"Missing {wd / name} — download from GitHub Releases (thanksgiving-2026-100m)")
+            raise SystemExit(f"Missing {wd / name} — download from GitHub Releases (thanksgiving-2026-3m / 30m / 100m)")
     model, tok = load_bundle(wd)
     params = sum(p.numel() for p in model.parameters())
     print(f"CognitivePhysicsLM loaded — {params:,} params on {next(model.parameters()).device}", flush=True)

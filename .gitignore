@@ -8,3 +8,6 @@
 __pycache__/
 .env
 native_training_checkpoint/
+scripts/
+GITHUB_NEW_REPO_PASTE.md
+RELEASE_NOTES_*.md

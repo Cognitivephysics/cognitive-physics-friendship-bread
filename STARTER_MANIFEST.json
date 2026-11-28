@@ -27,7 +27,7 @@
       },
       "starter_tarball": "FRIENDSHIP-BREAD-3M-NATIVE-20261126.tar.gz",
       "starter_tarball_sha256": "0eecc01833c8a9a7cb33aa63cf945ff17c4090520ec0a67e3f6b26744b719ac1",
-      "source_checkpoint": "models-FRIENDSHIP-BREAD/BREAD_FULL",
+      "export_label": "Breadcrumb-3M BREAD_FULL",
       "exported_at": "2026-11-26T22:16:34.984908+00:00"
     },
     "30m": {
@@ -45,7 +45,7 @@
       },
       "starter_tarball": "FRIENDSHIP-BREAD-30M-NATIVE-20261126.tar.gz",
       "starter_tarball_sha256": "c9451e0b032b00f01dc9ddf588063d5d057dae2aefceea16d914b5ed0d6cb3f8",
-      "source_checkpoint": "models-FRIENDSHIP-BREAD-P30M/BREAD_FULL",
+      "export_label": "Breadcrumb-30M BREAD_FULL",
       "exported_at": "2026-11-26T22:16:39.819867+00:00"
     },
     "100m": {
@@ -63,10 +63,10 @@
       },
       "starter_tarball": "FRIENDSHIP-BREAD-100M-PUBLIC-20261126.tar.gz",
       "starter_tarball_sha256": "c27be033447666e641e79556ff67e03ed305fb1ad78c9faeac94835068ba854f",
-      "source_checkpoint": "models-FRIENDSHIP-BREAD-P100M/BREAD_FULL",
+      "export_label": "Breadcrumb-100M BREAD_FULL",
       "exported_at": "2026-11-26T18:57:28.712624+00:00"
     }
   },
   "gguf_note": "Portable archives only; not stock llama.cpp or Ollama without custom arch",
-  "verified_by_maintainer": "Hashes for files on tagged Thanksgiving 2026 releases; verify after download."
+  "verification": "SHA256 for Thanksgiving 2026 release files — verify after download from GitHub."
 }

@@ -3,7 +3,7 @@
 ![Train → improve → share the next batch](assets/friendship-bread-ai-lab.png)
 
 **Report date:** 2026-11-26  
-**Scope:** Breadcrumb lineup training on local Cognitive Physics SLM stack  
+**Scope:** Breadcrumb lineup — from-scratch `CognitivePhysicsLM`  
 
 This is a **process report**, not a leaderboard claim.
 
@@ -41,20 +41,11 @@ Scrub removes progress metadata, footer leaks, symbol soup, and near-dedupes.
 
 Promotion policy used lowest step in retention window; several runs report `retention_ok: false`—weights are shared for **experimentation**, not certified regression-free.
 
-## 3M / 30M status
+## 3M / 30M / 100M status (Thanksgiving releases)
 
-- **3M:** SFT from `models/M1_BOOK`; export from `M_SFT` (~3M params); v2 retrain in progress
-- **30M:** SFT not yet promoted to `BREAD_FULL`
+All three sizes are on GitHub Releases (`thanksgiving-2026-3m`, `30m`, `100m`) with v2-clean SFT exports. Validation `retention_ok` was not always met — see per-size `BREADCRUMB_MANIFEST.json` on each release.
 
-## Repro (local monorepo)
-
-```bash
-./joel friendship-bread freeze-corpus
-./joel friendship-bread sft --profile p100m --retrain
-./joel friendship-bread export-breadcrumbs
-```
-
-Full grow-lab path documented in [THE_RECIPE.md](THE_RECIPE.md).
+Public reproduction path: download weights + [THE_RECIPE.md](THE_RECIPE.md) / [QUICKSTART.md](QUICKSTART.md).
 
 ## Integrity
 
