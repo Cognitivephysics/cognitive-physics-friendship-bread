@@ -1,0 +1,17 @@
+{
+  "product": "GROUNDMINDS Conditional Balance V2",
+  "organization": "https://github.com/Cognitivephysics",
+  "repository": "https://github.com/Cognitivephysics/cognitive-physics-friendship-bread",
+  "verified_math_path": "verified-research/groundminds-conditional-balance-v2",
+  "release_tag": "v1.0.0-verified",
+  "lean_toolchain": "leanprover/lean4:v4.24.0",
+  "mathlib_input_rev": "v4.24.0",
+  "mathlib_rev": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "certificate_target": "GROUNDMINDS_Conditional_Balance_V2.lean",
+  "source_sha256": "b515464c4b795574a717295bc4ffebe86835fe5e6dc8ebbea39ee32c9589090b",
+  "git_commit": "3fb95e57587e00bb21cf1db428e0df45e22f6cfa",
+  "manuscript": "Paper1_Conditional_Balance.md",
+  "comparator": "Paper1_Comparator_Challenge.txt",
+  "verify_script": "scripts/verify.sh",
+  "verification": "Run scripts/verify.sh; require RESULT: PASS and no sorryAx in certificate log."
+}

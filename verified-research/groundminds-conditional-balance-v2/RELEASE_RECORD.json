@@ -1,0 +1,8 @@
+{
+  "release_tag": "v1.0.0-verified",
+  "git_commit": "3fb95e57587e00bb21cf1db428e0df45e22f6cfa",
+  "source_sha256": "b515464c4b795574a717295bc4ffebe86835fe5e6dc8ebbea39ee32c9589090b",
+  "verified_at_utc": "2026-12-15T13:16:15Z",
+  "verification_certificate": "verification_certificate.txt",
+  "verify_result": "PASS"
+}

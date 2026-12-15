@@ -1,0 +1,411 @@
+-- Comparator challenge: statements and definitions from the original source.
+-- Proof holes are intentional here only; use the original file as Candidate Solution.
+import Mathlib
+
+set_option maxHeartbeats 1000000
+
+-- GROUNDMINDS: focused companion to Conditional Balance in Cognitive Physics.
+-- Extracted MR14–MR16 from V041; two MR13-dependent results omitted.
+-- Original declaration bodies retained. Article wrapper added below.
+-- Source extraction and wrapper require independent Lean replay.
+
+-- MR14: CARDINALITY COMPRESSION AND DISCOVERY
+namespace Groundminds.MR14
+
+-- Only positive candidate counts have the intended interpretation.
+-- Using a difference of logs makes the chain law algebraically exact.
+noncomputable def compression (N m : ℝ) : ℝ :=
+  Real.logb 10 N - Real.logb 10 m
+
+-- 082: Agreement with the original base-ten ratio definition.
+theorem compression_ratio (N m : ℝ)
+    (hN : 0 < N) (hm : 0 < m) :
+    compression N m = Real.logb 10 (N/m) := by
+  sorry
+
+-- 083: No elimination, no compression.
+theorem compression_self (N : ℝ) : compression N N = 0 := by
+  sorry
+
+-- 084: Compression gains compose exactly.
+theorem compression_chain (N m k : ℝ) :
+    compression N m + compression m k = compression N k := by
+  sorry
+
+-- 085: Smaller nonempty candidate sets give larger compression.
+theorem compression_mono (N m k : ℝ)
+    (hk : 0 < k) (hkm : k ≤ m) :
+    compression N m ≤ compression N k := by
+  sorry
+
+-- 086: Strict reduction gives strictly positive gain.
+theorem compression_strict (N m k : ℝ)
+    (hk : 0 < k) (hkm : k < m) :
+    compression N m < compression N k := by
+  sorry
+
+-- 087: For a nonempty subset of a finite hypothesis class,
+-- compression lies between zero and log10 of the initial count.
+theorem compression_bounds (N m : ℝ)
+    (hm : 1 ≤ m) (hsub : m ≤ N) :
+    0 ≤ compression N m ∧ compression N m ≤ Real.logb 10 N := by
+  sorry
+
+-- 088: Exact lower bound when at least one hypothesis is removed.
+theorem one_step_gain (N m k : ℝ)
+    (hk : 0 < k) (hstep : k + 1 ≤ m) :
+    Real.logb 10 (m/(m-1)) ≤
+      compression N k - compression N m := by
+  sorry
+
+-- 091: On positive cardinalities, equal compression means equal counts.
+theorem compression_equal_iff (N m k : ℝ)
+    (hm : 0 < m) (hk : 0 < k) :
+    compression N m = compression N k ↔ m = k := by
+  sorry
+
+-- 092: Equal compression can conceal opposite truth-retention status.
+theorem compression_not_truth :
+    ∃ C D : Finset ℕ,
+      0 ∈ C ∧ 0 ∉ D ∧
+      compression 2 (C.card : ℝ) = compression 2 (D.card : ℝ) := by
+  sorry
+
+-- 093: Lean totalizes logb at zero; therefore empty candidate
+-- sets must be rejected before computing a meaningful score.
+theorem empty_collision (N : ℝ) :
+    compression N 0 = compression N 1 := by
+  sorry
+
+end Groundminds.MR14
+
+
+
+-- MR15: RELATIVE ENTROPY AND CONDITIONAL BALANCE
+-- All KL statements use positive probabilities on the indexed support.
+-- For normalized KL both vectors sum to one; for conditioning q is
+-- restricted to the support of p and may sum to less than one.
+namespace Groundminds.MR15
+
+open scoped BigOperators
+
+noncomputable def klTerm (p q : ℝ) : ℝ := p * Real.log (p/q)
+
+noncomputable def klNats {n : ℕ} (p q : Fin n → ℝ) : ℝ :=
+  ∑ i : Fin n, klTerm (p i) (q i)
+
+noncomputable def kl10 {n : ℕ} (p q : Fin n → ℝ) : ℝ :=
+  klNats p q / Real.log 10
+
+noncomputable def residual {n : ℕ} (N m : ℝ) (p q : Fin n → ℝ) : ℝ :=
+  Groundminds.MR14.compression N m - kl10 p q
+
+-- 094: Pointwise logarithmic inequality underlying Gibbs' inequality.
+theorem term_lower (p q : ℝ) (hp : 0 < p) (hq : 0 < q) :
+    p-q ≤ klTerm p q := by
+  sorry
+
+-- 095: Strictness whenever the two positive weights differ.
+theorem term_strict (p q : ℝ) (hp : 0 < p) (hq : 0 < q)
+    (hne : p ≠ q) : p-q < klTerm p q := by
+  sorry
+
+-- 096: Self-divergence vanishes on positive support.
+theorem kl_self {n : ℕ} (p : Fin n → ℝ) (hp : ∀ i, 0 < p i) :
+    klNats p p = 0 := by
+  sorry
+
+-- 097: Normalization cancels the linear part exactly.
+theorem gap_sum {n : ℕ} (p q : Fin n → ℝ)
+    (hp : (∑ i : Fin n, p i) = 1)
+    (hq : (∑ i : Fin n, q i) = 1) :
+    (∑ i : Fin n, (klTerm (p i) (q i) - (p i-q i))) = klNats p q := by
+  sorry
+
+-- 098: Gibbs inequality for strictly positive finite distributions.
+theorem kl_nonneg {n : ℕ} (p q : Fin n → ℝ)
+    (hp : ∀ i, 0 < p i) (hq : ∀ i, 0 < q i)
+    (hps : (∑ i : Fin n, p i) = 1)
+    (hqs : (∑ i : Fin n, q i) = 1) : 0 ≤ klNats p q := by
+  sorry
+
+-- 099: Zero KL is equivalent to equality of the normalized distributions.
+theorem kl_zero_iff {n : ℕ} (p q : Fin n → ℝ)
+    (hp : ∀ i, 0 < p i) (hq : ∀ i, 0 < q i)
+    (hps : (∑ i : Fin n, p i) = 1)
+    (hqs : (∑ i : Fin n, q i) = 1) : klNats p q = 0 ↔ p = q := by
+  sorry
+
+-- 100: Base-ten conversion preserves nonnegativity.
+theorem kl10_nonneg {n : ℕ} (p q : Fin n → ℝ)
+    (hp : ∀ i, 0 < p i) (hq : ∀ i, 0 < q i)
+    (hps : (∑ i : Fin n, p i) = 1)
+    (hqs : (∑ i : Fin n, q i) = 1) : 0 ≤ kl10 p q := by
+  sorry
+
+-- 101: Base-ten KL has exactly the same equality condition.
+theorem kl10_zero_iff {n : ℕ} (p q : Fin n → ℝ)
+    (hp : ∀ i, 0 < p i) (hq : ∀ i, 0 < q i)
+    (hps : (∑ i : Fin n, p i) = 1)
+    (hqs : (∑ i : Fin n, q i) = 1) : kl10 p q = 0 ↔ p = q := by
+  sorry
+
+-- 102: Conditioning on an event of prior probability s gives
+-- KL(posterior || prior) = log10(1/s), even for nonuniform weights.
+-- The index set is the retained support, not the whole original universe.
+theorem conditional_kl {n : ℕ} (p q : Fin n → ℝ) (s : ℝ)
+    (hs : 0 < s) (hp : ∀ i, 0 < p i)
+    (hps : (∑ i : Fin n, p i) = 1)
+    (hcond : ∀ i, q i = s*p i) :
+    kl10 p q = Groundminds.MR14.compression 1 s := by
+  sorry
+
+-- 103: Exact condition for cardinality compression to equal KL
+-- in the conditioning model: the retained prior mass must be m/N.
+theorem conditional_balance_iff {n : ℕ} (p q : Fin n → ℝ)
+    (N m s : ℝ) (hN : 0 < N) (hm : 0 < m) (hs : 0 < s)
+    (hp : ∀ i, 0 < p i) (hps : (∑ i : Fin n, p i) = 1)
+    (hcond : ∀ i, q i = s*p i) :
+    residual N m p q = 0 ↔ s = m/N := by
+  sorry
+
+-- 104: C-H can be positive: matched distributions do not force C=0.
+theorem residual_positive {n : ℕ} (p : Fin n → ℝ) (N m : ℝ)
+    (hp : ∀ i, 0 < p i) (hm : 0 < m) (hNm : m < N) :
+    0 < residual N m p p := by
+  sorry
+
+-- 105: C-H can be negative: no cardinality reduction, but unequal
+-- normalized distributions have strictly positive relative entropy.
+theorem residual_negative {n : ℕ} (p q : Fin n → ℝ) (N : ℝ)
+    (hp : ∀ i, 0 < p i) (hq : ∀ i, 0 < q i)
+    (hps : (∑ i : Fin n, p i) = 1)
+    (hqs : (∑ i : Fin n, q i) = 1) (hne : p ≠ q) :
+    residual N N p q < 0 := by
+  sorry
+
+end Groundminds.MR15
+
+
+
+-- MR16: DISCRETE RESIDUAL DYNAMICS AND CONDITIONAL STABILITY
+namespace Groundminds.MR16
+
+noncomputable def score (N m s : ℝ) : ℝ :=
+  Groundminds.MR14.compression N m - Groundminds.MR14.compression 1 s
+
+-- 106: Connect the scalar score to the previously defined KL residual.
+theorem score_from_conditioning {n : ℕ} (p q : Fin n → ℝ)
+    (N m s : ℝ) (hs : 0 < s) (hp : ∀ i, 0 < p i)
+    (hps : (∑ i : Fin n, p i) = 1)
+    (hcond : ∀ i, q i = s*p i) :
+    Groundminds.MR15.residual N m p q = score N m s := by
+  sorry
+
+-- 107: Exact log-ratio representation (positive counts and mass).
+theorem score_ratio (N m s : ℝ)
+    (hN : 0 < N) (hm : 0 < m) (hs : 0 < s) :
+    score N m s = Real.logb 10 (s/(m/N)) := by
+  sorry
+
+-- 108: Exact increment; no assumption of equilibrium or attraction.
+theorem score_step (N m k s t : ℝ) :
+    score N k t - score N m s =
+    Groundminds.MR14.compression m k -
+    Groundminds.MR14.compression s t := by
+  sorry
+
+-- 109: The increment is the log ratio of the two retention fractions.
+theorem step_ratio (N m k s t : ℝ)
+    (hm : 0 < m) (hk : 0 < k) (hs : 0 < s) (ht : 0 < t) :
+    score N k t - score N m s = Real.logb 10 ((t/s)/(k/m)) := by
+  sorry
+
+-- 110: Exact sign criterion for the change in score.
+theorem step_positive_iff (N m k s t : ℝ)
+    (hm : 0 < m) (hk : 0 < k) (hs : 0 < s) (ht : 0 < t) :
+    score N m s < score N k t ↔ k/m < t/s := by
+  sorry
+
+-- 111: Balance preservation is equal relative retention, not mere nesting.
+theorem step_unchanged_iff (N m k s t : ℝ)
+    (hm : 0 < m) (hk : 0 < k) (hs : 0 < s) (ht : 0 < t) :
+    score N m s = score N k t ↔ k/m = t/s := by
+  sorry
+
+-- 112: A balanced two-candidate subset can leave balance in either
+-- direction when reduced to a singleton. The masses are feasible under
+-- a four-element prior (2/5, 1/10, 1/4, 1/4).
+theorem balanced_nesting_counterexample :
+    score 4 2 (1/2) = 0 ∧
+    0 < score 4 1 (2/5) ∧ score 4 1 (1/10) < 0 := by
+  sorry
+
+-- 113: An imposed linear feedback law is a strict contraction exactly
+-- when the magnitude of its multiplier is less than one.
+theorem contraction_iff (a : ℝ) :
+    (∀ r : ℝ, r ≠ 0 → |a*r| < |r|) ↔ |a| < 1 := by
+  sorry
+
+-- 114: Exact finite-time dynamics under the assumed feedback law.
+theorem feedback_exact (a : ℝ) (x : ℕ → ℝ)
+    (hstep : ∀ t, x (t+1) = a*x t) (t : ℕ) :
+    x t = a^t*x 0 := by
+  sorry
+
+-- 115: Exact absolute error after any finite number of feedback steps.
+theorem feedback_error (a : ℝ) (x : ℕ → ℝ)
+    (hstep : ∀ t, x (t+1) = a*x t) (t : ℕ) :
+    |x t| = |a^t| * |x 0| := by
+  sorry
+
+-- 116: A one-step robustness certificate under bounded disturbance.
+theorem robust_step (a r w R e : ℝ)
+    (hr : |r| ≤ R) (hw : |w| ≤ e)
+    (hbudget : |a| * R+e ≤ R) : |a*r+w| ≤ R := by
+  sorry
+
+-- 117: Every future step stays in the certified interval, provided
+-- the same feedback and disturbance bounds remain valid.
+theorem robust_invariant (a R e : ℝ) (x w : ℕ → ℝ)
+    (hinit : |x 0| ≤ R)
+    (hstep : ∀ t, x (t+1) = a*x t+w t)
+    (hnoise : ∀ t, |w t| ≤ e)
+    (hbudget : |a| * R+e ≤ R) (t : ℕ) : |x t| ≤ R := by
+  sorry
+
+end Groundminds.MR16
+
+
+
+
+-- Article-level statement: new composition of existing V041 lemmas.
+namespace Groundminds.Article
+open scoped BigOperators
+
+theorem conditional_residual_formula {n : ℕ} (p q : Fin n → ℝ)
+    (N m s : ℝ) (hN : 0 < N) (hm : 0 < m) (hs : 0 < s)
+    (hp : ∀ i, 0 < p i) (hps : (∑ i : Fin n, p i) = 1)
+    (hcond : ∀ i, q i = s*p i) :
+    Groundminds.MR15.residual N m p q = Real.logb 10 (s/(m/N)) := by
+  sorry
+
+end Groundminds.Article
+
+
+-- V2: actual finite hypothesis space, subset and full posterior.
+namespace Groundminds.FiniteBalance
+open scoped BigOperators
+
+noncomputable def mass {n : ℕ} (q : Fin n → ℝ)
+    (S : Finset (Fin n)) : ℝ := ∑ i ∈ S, q i
+
+noncomputable def posterior {n : ℕ} (q : Fin n → ℝ)
+    (S : Finset (Fin n)) (i : Fin n) : ℝ :=
+  if i ∈ S then q i / mass q S else 0
+
+noncomputable def C {n : ℕ} (S : Finset (Fin n)) : ℝ :=
+  MR14.compression (n : ℝ) (S.card : ℝ)
+
+noncomputable def H {n : ℕ} (q : Fin n → ℝ)
+    (S : Finset (Fin n)) : ℝ := MR15.kl10 (posterior q S) q
+
+noncomputable def psi {n : ℕ} (q : Fin n → ℝ)
+    (S : Finset (Fin n)) : ℝ := C S - H q S
+
+theorem mass_pos {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty) : 0 < mass q S := by
+  sorry
+
+theorem mass_le_one {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hQ : (∑ i, q i) = 1) : mass q S ≤ 1 := by
+  sorry
+
+theorem card_bounds {n : ℕ} (S : Finset (Fin n)) (hS : S.Nonempty) :
+    0 < (S.card : ℝ) ∧ (S.card : ℝ) ≤ (n : ℝ) := by
+  sorry
+
+theorem posterior_on {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (i : Fin n) (hi : i ∈ S) : posterior q S i = q i / mass q S := by
+  sorry
+
+theorem posterior_off {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (i : Fin n) (hi : i ∉ S) : posterior q S i = 0 := by
+  sorry
+
+theorem posterior_nonneg {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty) (i : Fin n) :
+    0 ≤ posterior q S i := by
+  sorry
+
+theorem posterior_support {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty) (i : Fin n) :
+    0 < posterior q S i ↔ i ∈ S := by
+  sorry
+
+theorem posterior_sum_on {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty) :
+    (∑ i ∈ S, posterior q S i) = 1 := by
+  sorry
+
+theorem posterior_sum {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty) :
+    (∑ i, posterior q S i) = 1 := by
+  sorry
+
+theorem kl_restrict {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n)) :
+    MR15.klNats (posterior q S) q = ∑ i ∈ S, MR15.klTerm (posterior q S i) (q i) := by
+  sorry
+
+theorem conditional_kl {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty) :
+    H q S = MR14.compression 1 (mass q S) := by
+  sorry
+
+theorem residual_score {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty) :
+    psi q S = MR16.score (n : ℝ) (S.card : ℝ) (mass q S) := by
+  sorry
+
+theorem residual_formula {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty) :
+    psi q S = Real.logb 10 (mass q S / ((S.card : ℝ) / (n : ℝ))) := by
+  sorry
+
+theorem balance_iff {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty) :
+    psi q S = 0 ↔ mass q S = (S.card : ℝ) / (n : ℝ) := by
+  sorry
+
+theorem uniform_balance {n : ℕ} (q : Fin n → ℝ) (S : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty)
+    (hu : ∀ i, q i = 1 / (n : ℝ)) : psi q S = 0 := by
+  sorry
+
+theorem singleton_balance_iff {n : ℕ} (q : Fin n → ℝ)
+    (hq : ∀ i, 0 < q i) :
+    (∀ i, psi q ({i} : Finset (Fin n)) = 0) ↔ (∀ i, q i = 1 / (n : ℝ)) := by
+  sorry
+
+theorem residual_change {n : ℕ} (q : Fin n → ℝ) (S T : Finset (Fin n))
+    (hq : ∀ i, 0 < q i) (hS : S.Nonempty) (hT : T.Nonempty) :
+    psi q T - psi q S = Real.logb 10
+      ((mass q T / mass q S) / ((T.card : ℝ) / (S.card : ℝ))) := by
+  sorry
+
+-- The paper-facing certificate includes probability and cardinality bounds,
+-- posterior normalization, full-space KL identity and exact balance.
+theorem finite_balance_certificate {n : ℕ} (q : Fin n → ℝ)
+    (S : Finset (Fin n)) (hq : ∀ i, 0 < q i)
+    (hQ : (∑ i, q i) = 1) (hS : S.Nonempty) :
+    (0 < mass q S ∧ mass q S ≤ 1) ∧
+    (0 < (S.card : ℝ) ∧ (S.card : ℝ) ≤ (n : ℝ)) ∧
+    (∀ i, 0 ≤ posterior q S i) ∧
+    (∑ i, posterior q S i) = 1 ∧
+    H q S = MR14.compression 1 (mass q S) ∧
+    psi q S = Real.logb 10 (mass q S / ((S.card : ℝ) / (n : ℝ))) ∧
+    (psi q S = 0 ↔ mass q S = (S.card : ℝ) / (n : ℝ)) := by
+  sorry
+
+end Groundminds.FiniteBalance
+
