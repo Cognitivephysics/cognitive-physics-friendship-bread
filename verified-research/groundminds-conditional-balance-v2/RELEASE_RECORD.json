@@ -4,7 +4,5 @@
   "source_sha256": "b515464c4b795574a717295bc4ffebe86835fe5e6dc8ebbea39ee32c9589090b",
   "verified_at_utc": "2026-12-15T13:16:15Z",
   "verification_certificate": "verification_certificate.txt",
-  "verify_result": "PASS",
-  "release_zip": "GROUNDMINDS_Conditional_Balance_V2_v1.0.0-verified.zip",
-  "release_zip_sha256": "7adf4202e334f62e7c4e7f1bc09492498daa7d2a35c2a848db3c792ebb70df20"
+  "verify_result": "PASS"
 }
