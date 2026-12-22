@@ -1,0 +1,90 @@
+{
+  "family": "Cognitive Physics Breadcrumbs",
+  "product_line": "Friendship Bread | Fully Baked",
+  "lineage_note": "Breadcrumb SFT on v2_clean corpus + revision packs; CP_SLM_STUDENT tokenizer.",
+  "organization": "GROUNDMINDS",
+  "announcement_date": "2026-11-26",
+  "occasion": "Thanksgiving 2026 — Starter Batch",
+  "tagline": "Made from scratch. Given in gratitude. Grown through discovery.",
+  "one_liner": "A starter batch of intelligence. Made from scratch. Meant to be shared.",
+  "lineup": [
+    {
+      "id": "friendship-bread-3m",
+      "name": "Friendship Bread | Fully Baked — 3M",
+      "role": "First starter",
+      "profile": "standard",
+      "P_label": "P-3.0M",
+      "deploy_bundle": "joel-lm/models-FRIENDSHIP-BREAD/BREAD_FULL",
+      "status": "training",
+      "github_slug": "friendship-bread-3m"
+    },
+    {
+      "id": "friendship-bread-30m",
+      "name": "Friendship Bread | Fully Baked — 30M",
+      "role": "Expanded starter",
+      "profile": "p30m",
+      "P_label": "P-30M",
+      "deploy_bundle": "joel-lm/models-FRIENDSHIP-BREAD-P30M/BREAD_FULL",
+      "status": "training",
+      "github_slug": "friendship-bread-30m"
+    },
+    {
+      "id": "friendship-bread-100m",
+      "name": "Friendship Bread | Fully Baked — 100M",
+      "role": "Canon-scale starter",
+      "profile": "p100m",
+      "P_label": "P-100M",
+      "deploy_bundle": "joel-lm/models-FRIENDSHIP-BREAD-P100M/BREAD_FULL",
+      "status": "weights_available",
+      "github_slug": "friendship-bread-100m"
+    },
+    {
+      "id": "fully-baked-friendship-bread-p10m",
+      "name": "Fully Baked Friendship Bread",
+      "role": "P-10M · Breadcrumbs v016 + My notes + CHERO + Unification (all-downloads Seagate)",
+      "profile": "p10m_all_downloads",
+      "P_label": "P-10M",
+      "deploy_bundle": "joel-lm/runs/FULLY-BAKED-ALL-DOWNLOADS-SEAGATE/seed-042/checkpoints/STEP-120450",
+      "status": "weights_available",
+      "github_slug": "fully-baked-friendship-bread-p10m",
+      "academy_lane": "fully_baked_all_downloads_seagate_live",
+      "ship_step": "STEP-120450"
+    }
+  ],
+  "principles": {
+    "identity": "Cognitive Physics Friendship Bread",
+    "origin": "Independently authored Cognitive Physics literature + from-scratch neural training on curated dialogue JSONL.",
+    "purpose": "Foundational weights for continued learning, experimentation, and independent research — not a finished product.",
+    "scientific_ambition": "Study how natural and artificial intelligences learn, adapt, organize, and persist — toward a rigorous inquiry into mind and matter.",
+    "scientific_integrity": "Measure first, explain second. No unverified capability claims.",
+    "philosophy": "Share the means of discovery, not merely its products.",
+    "spirit": "Gratitude, friendship, scientific freedom, generational continuity."
+  },
+  "release_bundle_includes": [
+    "model.safetensors",
+    "model-F16.gguf",
+    "model-Q8_0.gguf",
+    "model-Q4_K_M.gguf",
+    "config.json",
+    "tokenizer.json",
+    "native_training_checkpoint/model.pt",
+    "README.md",
+    "LICENSE",
+    "BREADCRUMB_MANIFEST.json"
+  ],
+  "export_breadcrumbs": "./joel friendship-bread export-breadcrumbs",
+  "gguf_doc": "docs/BREAD_GGUF_LLAMA_CPP.md",
+  "corpus_v2": {
+    "manifest": "joel-lm/corpus/manifests/CP_CORPUS_V2_CLEAN.json",
+    "ladder_master": "joel-lm/corpus/frozen/cp_master_v2_clean.jsonl",
+    "full_sft": "joel-lm/corpus/frozen/friendship_bread_full_v2_clean.jsonl"
+  },
+  "commands": {
+    "chat": "./joel bread",
+    "train_3m": "./joel friendship-bread sft --profile standard --retrain",
+    "train_30m": "./joel friendship-bread sft --profile p30m --retrain",
+    "train_100m": "./joel friendship-bread sft --profile p100m --retrain",
+    "train_100m_revision270": "bash scripts/bread-100m-fully-baked-revision270-fast-go.sh",
+    "release_prep": "./joel friendship-bread release-prep"
+  }
+}
