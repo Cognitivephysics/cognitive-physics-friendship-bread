@@ -47,7 +47,6 @@
       "deploy_bundle": "joel-lm/runs/FULLY-BAKED-ALL-DOWNLOADS-SEAGATE/seed-042/checkpoints/STEP-120450",
       "status": "weights_available",
       "github_slug": "fully-baked-friendship-bread-p10m",
-      "academy_lane": "fully_baked_all_downloads_seagate_live",
       "ship_step": "STEP-120450"
     }
   ],

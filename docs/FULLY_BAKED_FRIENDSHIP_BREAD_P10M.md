@@ -6,8 +6,7 @@ Read the day-of story: [STORY_THREE_DAYS_BEFORE_CHRISTMAS.md](STORY_THREE_DAYS_B
 
 **Display name:** Fully Baked Friendship Bread  
 **Ship step:** `STEP-120450` (Dec 2026)  
-**Academy lane:** `fully_baked_all_downloads_seagate_live`  
-**Format:** `User:` / `BREAD:` · Raw decode in [CP Academy](http://127.0.0.1:8766/academy)
+**Format:** `User:` / `BREAD:` (raw greedy decode with CognitivePhysics-slm-v1)
 
 ## Training corpus
 
@@ -32,7 +31,7 @@ CognitivePhysics-slm-v1/joel-lm/exports/FRIENDSHIP-BREAD-BREADCRUMBS-GITHUB/full
 | `model.pt` | Native PyTorch checkpoint (~10M params) |
 | `vocab.json` | Tokenizer |
 | `MODEL_CARD.md` | Lineage |
-| `training_config.json` | Academy lane + deploy path |
+| `training_config.json` | Deploy path + ship step |
 
 ## GitHub release (same flow as 3M / 30M / 100M)
 
@@ -40,8 +39,9 @@ CognitivePhysics-slm-v1/joel-lm/exports/FRIENDSHIP-BREAD-BREADCRUMBS-GITHUB/full
 2. Upload `fully-baked-friendship-bread-p10m/model.pt` as a **Release asset** on [cognitive-physics-friendship-bread](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread) (tag e.g. `fully-baked-p10m-step-120450`)
 3. Commit metadata only in the public repo (this doc + `STARTER_MANIFEST.json`); do not commit `.pt` unless you use LFS by choice
 
-## Talk in app
+## Load locally
 
 ```bash
-EXP_LEAN_SHIP_STEP=120450 bash ~/Developer/CognitivePhysics-slm-v1/scripts/bread-p10m-exp-lean-add-to-app.sh
+./joel chat --raw --format bread \
+  --ckpt-dir joel-lm/exports/FRIENDSHIP-BREAD-BREADCRUMBS-GITHUB/fully-baked-friendship-bread-p10m
 ```
