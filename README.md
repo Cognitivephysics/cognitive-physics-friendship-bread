@@ -11,7 +11,7 @@ Made from scratch. Shared in gratitude. Built to grow.
 
 ![Fully Baked Friendship Bread](docs/assets/fully-baked-christmas-2026-banner.png)
 
-**[Fully Baked Friendship Bread](docs/FULLY_BAKED_FRIENDSHIP_BREAD_P10M.md)** (~10M, `STEP-120450`) — story: [Three days before Christmas](docs/STORY_THREE_DAYS_BEFORE_CHRISTMAS.md)
+**[Fully Baked Friendship Bread](docs/FULLY_BAKED_FRIENDSHIP_BREAD_P10M.md)** (~10M, release `fully-baked-p10m-step-120450`) — story: [Three days before Christmas](docs/STORY_THREE_DAYS_BEFORE_CHRISTMAS.md)
 
 ---
 

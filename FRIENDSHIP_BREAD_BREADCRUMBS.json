@@ -41,13 +41,12 @@
     {
       "id": "fully-baked-friendship-bread-p10m",
       "name": "Fully Baked Friendship Bread",
-      "role": "P-10M · Breadcrumbs v016 + My notes + CHERO + Unification (all-downloads Seagate)",
-      "profile": "p10m_all_downloads",
+      "role": "P-10M holiday starter — Breadcrumbs v016 on v2_clean SFT",
+      "profile": "p10m",
       "P_label": "P-10M",
-      "deploy_bundle": "joel-lm/runs/FULLY-BAKED-ALL-DOWNLOADS-SEAGATE/seed-042/checkpoints/STEP-120450",
+      "release_tag": "fully-baked-p10m-step-120450",
       "status": "weights_available",
-      "github_slug": "fully-baked-friendship-bread-p10m",
-      "ship_step": "STEP-120450"
+      "github_slug": "fully-baked-friendship-bread-p10m"
     }
   ],
   "principles": {

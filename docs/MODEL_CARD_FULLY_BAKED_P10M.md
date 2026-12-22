@@ -7,8 +7,8 @@ Thanksgiving 2026 starter batch · GROUNDMINDS
 
 A **starter batch** of weights — not a finished intelligence and not a claim about consciousness or unified field theory proved in chat.
 
-- **Role:** P-10M · Breadcrumbs v016 + My notes + CHERO + Unification (all-downloads Seagate)
-- **Profile:** `p10m_all_downloads` (P-10M)
+- **Role:** P-10M holiday starter — Breadcrumbs v016 on v2_clean SFT
+- **Profile:** `p10m` (P-10M)
 - **Dialogue format:** `User:` / `BREAD:`
 - **Parameters (approx.):** ~10M
 

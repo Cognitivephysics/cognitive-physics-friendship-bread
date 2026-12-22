@@ -5,43 +5,30 @@
 Read the day-of story: [STORY_THREE_DAYS_BEFORE_CHRISTMAS.md](STORY_THREE_DAYS_BEFORE_CHRISTMAS.md)
 
 **Display name:** Fully Baked Friendship Bread  
-**Ship step:** `STEP-120450` (Dec 2026)  
-**Format:** `User:` / `BREAD:` (raw greedy decode with CognitivePhysics-slm-v1)
+**Release tag:** `fully-baked-p10m-step-120450` (Dec 2026)  
+**Format:** `User:` / `BREAD:` (see [QUICKSTART.md](QUICKSTART.md))
 
-## Training corpus
+## Training (public lineage)
 
-Merged Seagate jsonl `breadcrumbs_v016_all_downloads_train.jsonl`:
+Same public recipe as the Thanksgiving Breadcrumbs:
 
-- Friendship Bread Breadcrumbs v016 base
-- **My notes** (Downloads)
-- **GROUNDMINDS_Novelty_CHERO_Identity_v1**
-- **GROUNDMINDS_Unification_Training_001**
-- Prior all-downloads / LM / universe slices (deduped)
+- **Breadcrumbs v016** SFT stack on scrubbed Cognitive Physics dialogue
+- Frozen manifest: `CP_CORPUS_V2_CLEAN` (`version: 20261126`) — see [TRAINING_REPORT.md](TRAINING_REPORT.md) and `FRIENDSHIP_BREAD_BREADCRUMBS.json` → `corpus_v2`
 
-Pinned EXP-LEAN structural weights remain at `STEP-120250` on Seagate; this lineup entry is the **chat** weights for personal notes + Downloads.
+Training corpus JSONL is **not** shipped in this repository; weights are on **GitHub Releases** only.
 
-## Weights bundle (dev tree)
+## Download weights
 
-```
-CognitivePhysics-slm-v1/joel-lm/exports/FRIENDSHIP-BREAD-BREADCRUMBS-GITHUB/fully-baked-friendship-bread-p10m/
-```
+1. Open [Releases](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases) and select tag **`fully-baked-p10m-step-120450`** (when published).
+2. Download `model.pt` (and bundled tokenizer files if provided on that release).
+3. See [RELEASE_ASSETS.md](../RELEASE_ASSETS.md) for the Thanksgiving tags; Fully Baked follows the same pattern.
 
-| File | Role |
-|------|------|
-| `model.pt` | Native PyTorch checkpoint (~10M params) |
-| `vocab.json` | Tokenizer |
-| `MODEL_CARD.md` | Lineage |
-| `training_config.json` | Deploy path + ship step |
-
-## GitHub release (same flow as 3M / 30M / 100M)
-
-1. `./joel friendship-bread release-prep` in **CognitivePhysics-slm-v1**
-2. Upload `fully-baked-friendship-bread-p10m/model.pt` as a **Release asset** on [cognitive-physics-friendship-bread](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread) (tag e.g. `fully-baked-p10m-step-120450`)
-3. Commit metadata only in the public repo (this doc + `STARTER_MANIFEST.json`); do not commit `.pt` unless you use LFS by choice
-
-## Load locally
+## Chat locally
 
 ```bash
-./joel chat --raw --format bread \
-  --ckpt-dir joel-lm/exports/FRIENDSHIP-BREAD-BREADCRUMBS-GITHUB/fully-baked-friendship-bread-p10m
+cd quickstart
+pip install -r requirements.txt
+python bread_chat.py --ckpt-dir /path/to/downloaded/fully-baked-friendship-bread-p10m
 ```
+
+See [MODEL_CARD_FULLY_BAKED_P10M.md](MODEL_CARD_FULLY_BAKED_P10M.md) for bundle layout.

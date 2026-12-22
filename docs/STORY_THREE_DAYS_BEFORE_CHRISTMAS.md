@@ -6,7 +6,7 @@ On the wooden table, while the lights were still up and the snow still on the wi
 
 Not a finished mind — a **starter batch of intelligence**.
 
-**Fully Baked Friendship Bread** at **STEP-120450** is the P-10M weights that learned from the same spirit as the banner: from scratch, with gratitude, built to grow. The corpus was My notes, GROUNDMINDS Novelty CHERO, Unification Training, and the wider Downloads merge — breadcrumbs stirred into one loaf, trained fast, pinned beside the earlier EXP-LEAN structural pin at STEP-120450's elder sibling **120250**.
+**Fully Baked Friendship Bread** is the P-10M weights that learned from the same spirit as the banner: from scratch, with gratitude, built to grow — breadcrumb SFT on the same **v2_clean** dialogue lineage as the Thanksgiving line, stirred into one loaf and trained with the honest checklist: measure first, ship what passes evaluation.
 
 Santa at the chalkboard checked the honest list: **Train. Evaluate. Improve. Repeat.** The gingerbread slice wore **FULLY BAKED** in icing because the checkpoint was real, the export bundle was named, and the Friendship Bread project could point to it the way the Thanksgiving line pointed to 3M, 30M, and 100M.
 
