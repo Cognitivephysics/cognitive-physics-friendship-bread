@@ -1,5 +1,9 @@
 # Fully Baked Friendship Bread (P-10M)
 
+![Fully Baked Friendship Bread — three days before Christmas 2026](assets/fully-baked-christmas-2026-banner.png)
+
+Read the day-of story: [STORY_THREE_DAYS_BEFORE_CHRISTMAS.md](STORY_THREE_DAYS_BEFORE_CHRISTMAS.md)
+
 **Display name:** Fully Baked Friendship Bread  
 **Ship step:** `STEP-120450` (Dec 2026)  
 **Academy lane:** `fully_baked_all_downloads_seagate_live`  
