@@ -66,6 +66,20 @@
       "starter_tarball_sha256": "c27be033447666e641e79556ff67e03ed305fb1ad78c9faeac94835068ba854f",
       "export_label": "Breadcrumb-100M BREAD_FULL",
       "exported_at": "2026-11-26T18:57:28.712624+00:00"
+    },
+    "fully_baked_p10m": {
+      "slug": "fully-baked-friendship-bread-p10m",
+      "P_label": "P-10M",
+      "params": 10370880,
+      "release_tag": "fully-baked-p10m-step-120450",
+      "sha256_release_files": {
+        "model.safetensors": "dc4238f2bd6fd07e3e0256eab68f0e9858ffd000b021286ef3c070dfbd18ed61",
+        "model.pt": "5a751909b8eb0a33a086c6a4465b41db3bc0d505648a683780d1bc5106f43964",
+        "config.json": "e9f52865265c4102f4cc0b660f8f4e3255f93f76dc2038af22b1350c4d78abc8",
+        "tokenizer.json": "f14f34b288a012a588c49bfe60db2910403869c20982b37b585b74704685360b"
+      },
+      "starter_tarball": "FULLY-BAKED-P10M-NATIVE-20261222.tar.gz",
+      "exported_at": "2026-12-22T18:40:25.258419+00:00"
     }
   },
   "gguf_note": "Portable archives only; not stock llama.cpp or Ollama without custom arch",

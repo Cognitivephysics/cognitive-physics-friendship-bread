@@ -2,7 +2,7 @@
 
 ![Pick a release and run locally](assets/thanksgiving-chase.png)
 
-Weights are **not** in git. Use **Releases** + this folder’s Python tools (tags: `thanksgiving-2026-3m`, `thanksgiving-2026-30m`, `thanksgiving-2026-100m`).
+Weights are **not** in git. Use **Releases** + this folder’s Python tools (tags: `thanksgiving-2026-3m`, `thanksgiving-2026-30m`, `thanksgiving-2026-100m`, `fully-baked-p10m-step-120450`).
 
 ## 1. Clone (docs + quickstart code)
 
@@ -20,6 +20,7 @@ cd cognitive-physics-friendship-bread
 | 3M | [thanksgiving-2026-3m](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-3m) |
 | 30M | [thanksgiving-2026-30m](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-30m) |
 | 100M | [thanksgiving-2026-100m](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-100m) |
+| ~10M **Fully Baked** | [fully-baked-p10m-step-120450](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/fully-baked-p10m-step-120450) |
 
 **Browser:** open the release → download `model.safetensors`, `config.json`, `tokenizer.json` into `weights/`.
 
@@ -27,11 +28,13 @@ cd cognitive-physics-friendship-bread
 
 ```bash
 mkdir -p weights
-gh release download thanksgiving-2026-100m \
+gh release download fully-baked-p10m-step-120450 \
   --repo Cognitivephysics/cognitive-physics-friendship-bread \
   -D weights \
   -p model.safetensors -p config.json -p tokenizer.json
 ```
+
+(Thanksgiving tags: use `thanksgiving-2026-100m` or `thanksgiving-2026-3m` instead of `fully-baked-p10m-step-120450`.)
 
 **Verify** (optional): compare SHA256 to [STARTER_MANIFEST.json](../STARTER_MANIFEST.json).
 

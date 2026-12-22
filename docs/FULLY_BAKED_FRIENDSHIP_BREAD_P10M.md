@@ -28,7 +28,7 @@ Training corpus JSONL is **not** shipped in this repository; weights are on **Gi
 ```bash
 cd quickstart
 pip install -r requirements.txt
-python bread_chat.py --ckpt-dir /path/to/downloaded/fully-baked-friendship-bread-p10m
+python bread_chat.py --weights-dir /path/to/downloaded/weights
 ```
 
 See [MODEL_CARD_FULLY_BAKED_P10M.md](MODEL_CARD_FULLY_BAKED_P10M.md) for bundle layout.
