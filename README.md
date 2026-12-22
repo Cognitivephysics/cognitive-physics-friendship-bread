@@ -5,9 +5,13 @@
 **A starter batch of intelligence.**  
 Made from scratch. Shared in gratitude. Built to grow.
 
-**Thanksgiving — November 26, 2026**
+**Thanksgiving — November 26, 2026** · **Fully Baked — December 22, 2026** (three days before Christmas)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+![Fully Baked Friendship Bread](docs/assets/fully-baked-christmas-2026-banner.png)
+
+**[Fully Baked Friendship Bread](docs/FULLY_BAKED_FRIENDSHIP_BREAD_P10M.md)** (~10M, `STEP-120450`) — story: [Three days before Christmas](docs/STORY_THREE_DAYS_BEFORE_CHRISTMAS.md)
 
 ---
 
