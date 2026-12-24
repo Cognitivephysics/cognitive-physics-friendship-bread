@@ -19,16 +19,21 @@ Training corpus JSONL is **not** shipped in this repository; weights are on **Gi
 
 ## Download weights
 
-1. Open [Releases](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases) and select tag **`fully-baked-p10m-step-120450`** (when published).
-2. Download `model.pt` (and bundled tokenizer files if provided on that release).
-3. See [RELEASE_ASSETS.md](../RELEASE_ASSETS.md) for the Thanksgiving tags; Fully Baked follows the same pattern.
+1. Open [Releases](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases) and select tag **`fully-baked-p10m-step-120450`**.
+2. **For chat:** download `model.safetensors`, `config.json`, and `tokenizer.json` into one folder (e.g. `weights/`).
+3. **For native resume / fine-tune:** download `model.pt` and `vocab.json`.
+4. **All-in-one:** `FULLY-BAKED-P10M-NATIVE-20261222.tar.gz` on that release.
+5. Verify SHA256 against [`STARTER_MANIFEST.json`](../STARTER_MANIFEST.json) → `breadcrumbs.fully_baked_p10m.sha256_release_files`.
+
+See [RELEASE_ASSETS.md](../RELEASE_ASSETS.md) for the full asset list per tag.
 
 ## Chat locally
 
+From the repo root (after clone + download):
+
 ```bash
-cd quickstart
-pip install -r requirements.txt
-python bread_chat.py --weights-dir /path/to/downloaded/weights
+pip install -r quickstart/requirements.txt
+python quickstart/bread_chat.py --weights-dir weights
 ```
 
-See [MODEL_CARD_FULLY_BAKED_P10M.md](MODEL_CARD_FULLY_BAKED_P10M.md) for bundle layout.
+Step-by-step: [QUICKSTART.md](QUICKSTART.md). Bundle layout: [MODEL_CARD_FULLY_BAKED_P10M.md](MODEL_CARD_FULLY_BAKED_P10M.md).

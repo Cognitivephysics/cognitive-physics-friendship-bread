@@ -60,9 +60,13 @@ For chat today: use **safetensors** with **[Quick start](docs/QUICKSTART.md)** (
 
 ```bash
 git clone https://github.com/Cognitivephysics/cognitive-physics-friendship-bread.git && cd cognitive-physics-friendship-bread
-gh release download thanksgiving-2026-100m -D weights -p model.safetensors -p config.json -p tokenizer.json
+gh release download fully-baked-p10m-step-120450 \
+  --repo Cognitivephysics/cognitive-physics-friendship-bread \
+  -D weights -p model.safetensors -p config.json -p tokenizer.json
 pip install -r quickstart/requirements.txt && python quickstart/bread_chat.py --weights-dir weights
 ```
+
+Prefer the Thanksgiving 100M starter? Swap the tag for `thanksgiving-2026-100m`.
 
 (See [docs/QUICKSTART.md](docs/QUICKSTART.md) if you don’t use `gh`.)
 

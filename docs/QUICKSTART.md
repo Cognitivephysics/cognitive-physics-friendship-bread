@@ -36,7 +36,7 @@ gh release download fully-baked-p10m-step-120450 \
 
 (Thanksgiving tags: use `thanksgiving-2026-100m` or `thanksgiving-2026-3m` instead of `fully-baked-p10m-step-120450`.)
 
-**Verify** (optional): compare SHA256 to [STARTER_MANIFEST.json](../STARTER_MANIFEST.json).
+**Verify** (optional): compare SHA256 to [STARTER_MANIFEST.json](../STARTER_MANIFEST.json) (`breadcrumbs.fully_baked_p10m` for this tag; Thanksgiving tags use `breadcrumbs.3m` / `30m` / `100m`).
 
 ## 3. Install deps
 

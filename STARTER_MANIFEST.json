@@ -83,5 +83,5 @@
     }
   },
   "gguf_note": "Portable archives only; not stock llama.cpp or Ollama without custom arch",
-  "verification": "SHA256 for Thanksgiving 2026 release files — verify after download from GitHub."
+  "verification": "SHA256 for release files (Thanksgiving 2026 + Fully Baked P-10M) — verify after download from GitHub."
 }
