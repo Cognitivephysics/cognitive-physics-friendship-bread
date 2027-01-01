@@ -5,13 +5,23 @@
 **A starter batch of intelligence.**  
 Made from scratch. Shared in gratitude. Built to grow.
 
-**Thanksgiving — November 26, 2026** · **Fully Baked — December 22, 2026** (three days before Christmas)
+**Thanksgiving — November 26, 2026** · **Fully Baked — December 22, 2026** · **New Year — January 1, 2027**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ![Fully Baked Friendship Bread](docs/assets/fully-baked-christmas-2026-banner.png)
 
-**[Fully Baked Friendship Bread](docs/FULLY_BAKED_FRIENDSHIP_BREAD_P10M.md)** (~10M, release `fully-baked-p10m-step-120450`) — story: [Three days before Christmas](docs/STORY_THREE_DAYS_BEFORE_CHRISTMAS.md)
+**[Fully Baked Friendship Bread](docs/FULLY_BAKED_FRIENDSHIP_BREAD_P10M.md)** (~10M, release [**`fully-baked-p10m-step-120450`**](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/fully-baked-p10m-step-120450)) — story: [Three days before Christmas](docs/STORY_THREE_DAYS_BEFORE_CHRISTMAS.md)
+
+![Cognitive Physics P10 New Years Model](docs/assets/new-year-2027-banner.png)
+
+**[Cognitive Physics P10 New Years Model](https://github.com/Cognitivephysics/cognitive-physics-p10-new-years-model)** (~10M, release [**`cp-p10-new-years-v1-step-8500`**](https://github.com/Cognitivephysics/cognitive-physics-p10-new-years-model/releases/tag/cp-p10-new-years-v1-step-8500)) — story: [Happy 2027](https://github.com/Cognitivephysics/cognitive-physics-p10-new-years-model/blob/main/docs/STORY_HAPPY_2027.md) · [sibling doc](docs/NEW_YEAR_P10_SIBLING.md)
+
+| Occasion | Repo / release | Format |
+|----------|----------------|--------|
+| Thanksgiving Breadcrumbs 3M / 30M / 100M | [**This repo — Releases**](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases) | `User:` / `BREAD:` |
+| Fully Baked P-10M | [**`fully-baked-p10m-step-120450`**](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/fully-baked-p10m-step-120450) | `User:` / `BREAD:` |
+| **New Year's Edition P-10M** | [**`cognitive-physics-p10-new-years-model`**](https://github.com/Cognitivephysics/cognitive-physics-p10-new-years-model) → [**`cp-p10-new-years-v1-step-8500`**](https://github.com/Cognitivephysics/cognitive-physics-p10-new-years-model/releases/tag/cp-p10-new-years-v1-step-8500) | `User:` / `Cognitive Physics:` |
 
 ---
 
@@ -80,6 +90,7 @@ Prefer the Thanksgiving 100M starter? Swap the tag for `thanksgiving-2026-100m`.
 | [docs/MODEL_CARD.md](docs/MODEL_CARD.md) | Architecture, params, limits |
 | [docs/TRAINING_REPORT.md](docs/TRAINING_REPORT.md) | Corpus, steps, metrics (honest) |
 | [docs/BREADCRUMB_LINEAGE.md](docs/BREADCRUMB_LINEAGE.md) | 3M / 30M / 100M tree |
+| [docs/NEW_YEAR_P10_SIBLING.md](docs/NEW_YEAR_P10_SIBLING.md) | **New Year's Edition** (separate repo + release) |
 | [docs/THE_RECIPE.md](docs/THE_RECIPE.md) | Train + infer reproduction |
 | [STARTER_MANIFEST.json](STARTER_MANIFEST.json) | Hashes, versions, license |
 | [RELEASE_ASSETS.md](RELEASE_ASSETS.md) | What each Release contains |

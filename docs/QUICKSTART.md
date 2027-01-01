@@ -21,6 +21,7 @@ cd cognitive-physics-friendship-bread
 | 30M | [thanksgiving-2026-30m](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-30m) |
 | 100M | [thanksgiving-2026-100m](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/thanksgiving-2026-100m) |
 | ~10M **Fully Baked** | [fully-baked-p10m-step-120450](https://github.com/Cognitivephysics/cognitive-physics-friendship-bread/releases/tag/fully-baked-p10m-step-120450) |
+| ~10M **New Year's Edition** | [**cognitive-physics-p10-new-years-model**](https://github.com/Cognitivephysics/cognitive-physics-p10-new-years-model) → [cp-p10-new-years-v1-step-8500](https://github.com/Cognitivephysics/cognitive-physics-p10-new-years-model/releases/tag/cp-p10-new-years-v1-step-8500) (`Cognitive Physics:` lane) |
 
 **Browser:** open the release → download `model.safetensors`, `config.json`, `tokenizer.json` into `weights/`.
 
